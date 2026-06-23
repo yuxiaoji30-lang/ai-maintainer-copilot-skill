@@ -5,7 +5,7 @@ Use this as a starting point only. Replace placeholders and verify every metric 
 ## Repository URL
 
 ```text
-https://github.com/<github-username>/ai-maintainer-copilot-skill
+https://github.com/yuxiaoji30-lang/ai-maintainer-copilot-skill
 ```
 
 ## Role
