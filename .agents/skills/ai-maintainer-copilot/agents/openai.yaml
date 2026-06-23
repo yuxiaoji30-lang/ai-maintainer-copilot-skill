@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Maintainer Copilot"
+  short_description: "AI workflows for OSS maintainers."
+  default_prompt: "Use $ai-maintainer-copilot to triage issues, review pull requests, and draft release notes for an open-source project."
+
+policy:
+  allow_implicit_invocation: true
