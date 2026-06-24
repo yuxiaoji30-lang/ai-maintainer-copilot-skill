@@ -56,6 +56,7 @@ For code review or PR preparation:
 4. Lead with actionable findings ordered by severity.
 5. Cite file paths and line numbers where possible.
 6. Avoid style-only comments unless the repository has an explicit convention or the style issue hides a real bug.
+7. For security-sensitive changes, work through `references/security-review-checklist.md`.
 
 Output format:
 
