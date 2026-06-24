@@ -32,10 +32,13 @@ and API-credit-backed maintainer automation.
   agents/openai.yaml               # interface metadata + invocation policy
   references/
     ai-maintenance-patterns.md     # full triage / review / release loops
+    security-review-checklist.md   # security-focused review checklist
     codex-for-oss-application.md   # application prep notes and drafting rules
 AGENTS.md                          # entry point for Codex / agent runtimes
 examples/
   issue-triage-walkthrough.md      # worked example (prompt-injection aware)
+  pr-review-walkthrough.md         # worked example (severity-ordered review)
+  release-notes-walkthrough.md     # worked example (grouped release notes)
   codex-for-oss-application-draft.md
 scripts/
   validate_skill.py                # self-contained structural validator
