@@ -3,6 +3,17 @@
 All notable changes to this project are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- `references/security-review-checklist.md` for security-focused PR/issue review,
+  wired into the PR review workflow in `SKILL.md`.
+- Worked examples for pull request review and release notes.
+- Issue templates, a pull request template, and a security contact link.
+- `CODE_OF_CONDUCT.md`.
+- Finalized Codex for OSS application answer set in the example draft.
+
 ## [0.1.0] - 2026-06-23
 
 ### Added
